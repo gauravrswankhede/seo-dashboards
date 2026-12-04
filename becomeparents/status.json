@@ -1,10 +1,10 @@
 {
- "lastRunUtc": "2026-12-02T21:40:04Z",
+ "lastRunUtc": "2026-12-04T01:09:32Z",
  "ok": true,
  "pagesScanned": 351,
  "pagesLive": 350,
  "source": "sitemap",
- "changesThisRun": 0,
+ "changesThisRun": 198,
  "networkErrors": 0,
  "intervalHours": 4,
  "checks": [
@@ -151,7 +151,7 @@
   {
    "id": "alt",
    "label": "Pages with images missing alt text",
-   "pages": 179,
+   "pages": 188,
    "examples": [
     "https://becomeparents.com/blog/",
     "https://becomeparents.com/breaking-myths-about-international-surrogacy/",
