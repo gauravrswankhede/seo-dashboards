@@ -1,10 +1,10 @@
 {
- "lastRunUtc": "2026-12-06T01:45:05Z",
+ "lastRunUtc": "2026-12-06T13:37:25Z",
  "ok": true,
  "pagesScanned": 351,
  "pagesLive": 350,
  "source": "sitemap",
- "changesThisRun": 0,
+ "changesThisRun": 200,
  "networkErrors": 0,
  "intervalHours": 4,
  "checks": [
@@ -12,13 +12,9 @@
    "id": "yahoo",
    "label": "Old Yahoo email still shown",
    "task": "BP-02",
-   "pages": 200,
+   "pages": 1,
    "examples": [
-    "https://becomeparents.com/blog/",
-    "https://becomeparents.com/how-to-find-best-asian-egg-donors/",
-    "https://becomeparents.com/hope-in-georgia-through-surrogacy/",
-    "https://becomeparents.com/countries-where-surrogacy-is-allowed-around-the-world-a-clear-friendly-guide-for-intended-parents/",
-    "https://becomeparents.com/surrogacy-cost-around-the-world/"
+    "https://becomeparents.com/faq/"
    ]
   },
   {
