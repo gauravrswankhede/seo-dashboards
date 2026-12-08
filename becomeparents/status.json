@@ -1,10 +1,10 @@
 {
- "lastRunUtc": "2026-12-08T02:12:28Z",
+ "lastRunUtc": "2026-12-08T15:35:55Z",
  "ok": true,
- "pagesScanned": 351,
- "pagesLive": 350,
+ "pagesScanned": 349,
+ "pagesLive": 348,
  "source": "sitemap",
- "changesThisRun": 2,
+ "changesThisRun": 134,
  "networkErrors": 0,
  "intervalHours": 4,
  "checks": [
@@ -41,10 +41,10 @@
    "pages": 200,
    "examples": [
     "https://becomeparents.com/blog/",
-    "https://becomeparents.com/surrogacy-for-gay-couples-your-complete-guide-to-building-a-family-through-surrogacy/",
+    "https://becomeparents.com/positive-and-negative-aspects-of-surrogate-parenthood/",
+    "https://becomeparents.com/analysis-on-third-party-reproduction/",
     "https://becomeparents.com/how-to-find-best-asian-egg-donors/",
-    "https://becomeparents.com/hope-in-georgia-through-surrogacy/",
-    "https://becomeparents.com/countries-where-surrogacy-is-allowed-around-the-world-a-clear-friendly-guide-for-intended-parents/"
+    "https://becomeparents.com/common-myths-around-surrogacy/"
    ]
   },
   {
@@ -54,10 +54,10 @@
    "pages": 200,
    "examples": [
     "https://becomeparents.com/blog/",
-    "https://becomeparents.com/surrogacy-for-gay-couples-your-complete-guide-to-building-a-family-through-surrogacy/",
+    "https://becomeparents.com/positive-and-negative-aspects-of-surrogate-parenthood/",
+    "https://becomeparents.com/analysis-on-third-party-reproduction/",
     "https://becomeparents.com/how-to-find-best-asian-egg-donors/",
-    "https://becomeparents.com/hope-in-georgia-through-surrogacy/",
-    "https://becomeparents.com/countries-where-surrogacy-is-allowed-around-the-world-a-clear-friendly-guide-for-intended-parents/"
+    "https://becomeparents.com/common-myths-around-surrogacy/"
    ]
   },
   {
@@ -76,10 +76,10 @@
    "pages": 200,
    "examples": [
     "https://becomeparents.com/blog/",
-    "https://becomeparents.com/surrogacy-for-gay-couples-your-complete-guide-to-building-a-family-through-surrogacy/",
+    "https://becomeparents.com/positive-and-negative-aspects-of-surrogate-parenthood/",
+    "https://becomeparents.com/analysis-on-third-party-reproduction/",
     "https://becomeparents.com/how-to-find-best-asian-egg-donors/",
-    "https://becomeparents.com/hope-in-georgia-through-surrogacy/",
-    "https://becomeparents.com/countries-where-surrogacy-is-allowed-around-the-world-a-clear-friendly-guide-for-intended-parents/"
+    "https://becomeparents.com/common-myths-around-surrogacy/"
    ]
   },
   {
@@ -92,7 +92,7 @@
   {
    "id": "no_meta",
    "label": "Pages missing a meta description",
-   "pages": 135,
+   "pages": 133,
    "examples": [
     "https://becomeparents.com/author/admin/",
     "https://becomeparents.com/author/admin/page/1/",
@@ -127,7 +127,7 @@
   {
    "id": "noindex",
    "label": "Pages set to noindex",
-   "pages": 112,
+   "pages": 110,
    "examples": [
     "https://becomeparents.com/author/admin/",
     "https://becomeparents.com/author/admin/page/1/",
@@ -147,13 +147,13 @@
   {
    "id": "alt",
    "label": "Pages with images missing alt text",
-   "pages": 188,
+   "pages": 186,
    "examples": [
     "https://becomeparents.com/blog/",
-    "https://becomeparents.com/breaking-myths-about-international-surrogacy/",
-    "https://becomeparents.com/emotional-and-ethical-aspects-of-surrogacy/",
-    "https://becomeparents.com/navigating-global-surrogacy-laws-in-2025/",
-    "https://becomeparents.com/understanding-your-options-in-2025/"
+    "https://becomeparents.com/vital-role-of-pregnancy-nutrition/",
+    "https://becomeparents.com/pre-birth-orders-and-post-birth-orders/",
+    "https://becomeparents.com/role-of-a-legal-counselor/",
+    "https://becomeparents.com/surrogates-medical-autonomy/"
    ],
    "generic": true
   },
