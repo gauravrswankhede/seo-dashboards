@@ -1,10 +1,10 @@
 {
- "lastRunUtc": "2026-12-12T01:35:41Z",
+ "lastRunUtc": "2026-12-12T19:45:22Z",
  "ok": true,
  "pagesScanned": 349,
  "pagesLive": 348,
  "source": "sitemap",
- "changesThisRun": 0,
+ "changesThisRun": 227,
  "networkErrors": 0,
  "intervalHours": 4,
  "checks": [
@@ -21,9 +21,8 @@
    "id": "success",
    "label": "Unsourced success-rate claim (85\u201390% / highest success rate)",
    "task": "BP-03",
-   "pages": 2,
+   "pages": 1,
    "examples": [
-    "https://becomeparents.com/right-surrogacy-destination-top-in-2025/",
     "https://becomeparents.com/"
    ]
   },
@@ -147,7 +146,7 @@
   {
    "id": "alt",
    "label": "Pages with images missing alt text",
-   "pages": 186,
+   "pages": 187,
    "examples": [
     "https://becomeparents.com/blog/",
     "https://becomeparents.com/vital-role-of-pregnancy-nutrition/",
