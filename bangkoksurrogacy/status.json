@@ -1,11 +1,11 @@
 {
- "lastRunUtc": "2026-12-14T03:49:38Z",
+ "lastRunUtc": "2026-12-14T21:01:33Z",
  "ok": true,
- "pagesScanned": 158,
- "pagesLive": 157,
+ "pagesScanned": 159,
+ "pagesLive": 159,
  "source": "sitemap",
- "changesThisRun": 1,
- "networkErrors": 1,
+ "changesThisRun": 21,
+ "networkErrors": 0,
  "intervalHours": 4,
  "checks": [
   {
@@ -30,7 +30,7 @@
    "id": "yahoo",
    "label": "Old Yahoo email still shown",
    "task": "BS-08",
-   "pages": 157,
+   "pages": 159,
    "examples": [
     "https://bangkoksurrogacy.com/blog/",
     "https://bangkoksurrogacy.com/all-you-need-to-know-about-surrogacy/",
@@ -43,7 +43,7 @@
    "id": "admin",
    "label": "Author shown as 'admin'",
    "task": "BS-09",
-   "pages": 118,
+   "pages": 117,
    "examples": [
     "https://bangkoksurrogacy.com/all-you-need-to-know-about-surrogacy/",
     "https://bangkoksurrogacy.com/what-help-can-a-surrogacy-agency-offer-post-delivery-for-my-baby/",
@@ -62,7 +62,7 @@
   {
    "id": "no_meta",
    "label": "Pages missing a meta description",
-   "pages": 51,
+   "pages": 52,
    "examples": [
     "https://bangkoksurrogacy.com/all-you-need-to-know-about-surrogacy/",
     "https://bangkoksurrogacy.com/what-to-do-after-the-embryo-transfer/",
@@ -105,13 +105,13 @@
   {
    "id": "thin",
    "label": "Thin pages (under 300 words)",
-   "pages": 6,
+   "pages": 7,
    "examples": [
+    "https://bangkoksurrogacy.com/test-post/",
     "https://bangkoksurrogacy.com/gallery/",
     "https://bangkoksurrogacy.com/our-team/",
     "https://bangkoksurrogacy.com/contact-us/",
-    "https://bangkoksurrogacy.com/ourteam/",
-    "https://bangkoksurrogacy.com/ourteam/dr-khandwala/"
+    "https://bangkoksurrogacy.com/ourteam/"
    ],
    "generic": true
   },

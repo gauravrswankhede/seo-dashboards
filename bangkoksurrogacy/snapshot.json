@@ -1,7 +1,7 @@
 {
 "https://bangkoksurrogacy.com/": {
 "canonical": "https://bangkoksurrogacy.com/",
-"fingerprint": "23e1f1f7fb7de47d",
+"fingerprint": "1ca9d4a50d25995b",
 "h1": [
 "THE MOST TRUSTED SURROGACY AGENCY IN BANGKOK",
 "Surrogacy in Bangkok"
@@ -30,7 +30,7 @@
 ],
 "status": 200,
 "title": "Best Ethical Surrogacy Agency in Bangkok, Asia IVF Center Cost in Thailand",
-"words": 1952
+"words": 1918
 },
 "https://bangkoksurrogacy.com/4-easy-ways-to-locate-the-best-surrogacy-agency-to-help-you-with-your-parenthood-dreams/": {
 "canonical": "https://bangkoksurrogacy.com/4-easy-ways-to-locate-the-best-surrogacy-agency-to-help-you-with-your-parenthood-dreams/",
@@ -373,8 +373,30 @@
 "words": 623
 },
 "https://bangkoksurrogacy.com/assisted-hatching/": {
+"canonical": "https://bangkoksurrogacy.com/assisted-hatching/",
+"fingerprint": "5ea711cff8d20274",
+"h1": [
+"Assisted Hatching"
+],
+"h2": [
+"Get In Touch"
+],
+"img_missing_alt": 0,
 "lastmod": "2025-03-12T08:00:39+00:00",
-"status": 0
+"meta_description": "Assisted hatching is a microscopic laboratory procedure designed to increase the chances of pregnancy by thinning the embryo's outer shell which helps to ensure that the correct embryo hatches from the membrane.",
+"og_image": true,
+"robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+"schema": [
+"Article",
+"ImageObject",
+"Organization",
+"Person",
+"WebPage",
+"WebSite"
+],
+"status": 200,
+"title": "Assisted Hatching with IVF, Best assisted Hatching Infertility Treatment",
+"words": 650
 },
 "https://bangkoksurrogacy.com/become-a-donor/": {
 "canonical": "https://bangkoksurrogacy.com/become-a-donor/",
@@ -458,7 +480,7 @@
 },
 "https://bangkoksurrogacy.com/blog/": {
 "canonical": "https://bangkoksurrogacy.com/blog/",
-"fingerprint": "e382737aba87921c",
+"fingerprint": "f78a8265601a3f51",
 "h1": [
 "Blog"
 ],
@@ -478,7 +500,7 @@
 ],
 "status": 200,
 "title": "Surrogacy blog, best surrogacy guide for Surrogates, IP's, and donors in 2022",
-"words": 954
+"words": 890
 },
 "https://bangkoksurrogacy.com/can-a-male-be-a-surrogate/": {
 "canonical": "https://bangkoksurrogacy.com/can-a-male-be-a-surrogate/",
@@ -2597,22 +2619,22 @@
 "words": 1535
 },
 "https://bangkoksurrogacy.com/surrogacy-in-australia-is-for-everyone-but-there-is-something-for-you-know/": {
-"canonical": "https://bangkoksurrogacy.com/surrogacy-in-australia-is-for-everyone-but-there-is-something-for-you-know/",
-"fingerprint": "d510623e75d572b6",
+"canonical": "https://bangkoksurrogacy.com/surrogacy-in-kenya/",
+"fingerprint": "c3cc9dad11f0b246",
 "h1": [
-"Blog"
+"Surrogacy in Kenya"
 ],
 "h2": [
-"How surrogacy works in Australia?",
+"Surrogacy in Kenya : An overview",
 "Get In Touch"
 ],
 "img_missing_alt": 0,
 "lastmod": "2022-11-30T11:39:53+00:00",
-"meta_description": "Surrogacy in Australia is a good option for couples or individuals that are looking for a reasonably priced surrogacy plan backed by top notch medical services.",
+"meta_description": "Is surrogacy legal in Kenya? There is no law for surrogacy in Kenya. We are the best Surrogacy clinics at low surrogacy cost. Contact our surrogacy agency in Kenya.",
 "og_image": true,
-"robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+"robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
 "schema": [
-"BlogPosting",
+"Article",
 "ImageObject",
 "Organization",
 "Person",
@@ -2620,8 +2642,8 @@
 "WebSite"
 ],
 "status": 200,
-"title": "Surrogacy in Australia is for Everyone, but there is Something for you Know",
-"words": 1010
+"title": "Surrogacy clinic in Kenya, laws, Cost, surrogacy in Kenya for Gay",
+"words": 720
 },
 "https://bangkoksurrogacy.com/surrogacy-in-australia-is-it-worth-going-for-the-realization-of-your-parenthood-dreams/": {
 "canonical": "https://bangkoksurrogacy.com/surrogacy-in-australia-is-it-worth-going-for-the-realization-of-your-parenthood-dreams/",
@@ -2998,7 +3020,7 @@
 },
 "https://bangkoksurrogacy.com/surrogacy-in-georgia-facts/": {
 "canonical": "https://bangkoksurrogacy.com/surrogacy-in-georgia-facts/",
-"fingerprint": "904965b0d66c5b06",
+"fingerprint": "54271f17065b6fdf",
 "h1": [
 "Blog"
 ],
@@ -3022,7 +3044,7 @@
 ],
 "status": 200,
 "title": "Best Surrogacy in Georgia | Points to check before proceeding surrogacy in Georgia-2023",
-"words": 1179
+"words": 1181
 },
 "https://bangkoksurrogacy.com/surrogacy-in-georgia-what-are-your-best-options/": {
 "canonical": "https://bangkoksurrogacy.com/surrogacy-in-georgia-what-are-your-best-options/",
@@ -3477,6 +3499,32 @@
 "status": 200,
 "title": "Surrogate Mother in Georgia: What all You Need to Know",
 "words": 935
+},
+"https://bangkoksurrogacy.com/test-post/": {
+"canonical": "https://bangkoksurrogacy.com/test-post/",
+"fingerprint": "22b591e3af851348",
+"h1": [
+"Blog"
+],
+"h2": [
+"Get In Touch"
+],
+"img_missing_alt": 0,
+"lastmod": "2026-12-14T16:50:17+00:00",
+"meta_description": "",
+"og_image": false,
+"robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+"schema": [
+"BlogPosting",
+"ImageObject",
+"Organization",
+"Person",
+"WebPage",
+"WebSite"
+],
+"status": 200,
+"title": "test post - Bangkok Surrogacy",
+"words": 233
 },
 "https://bangkoksurrogacy.com/testimonials/": {
 "canonical": "https://bangkoksurrogacy.com/testimonials/",
