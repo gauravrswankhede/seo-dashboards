@@ -1,11 +1,11 @@
 {
- "lastRunUtc": "2026-12-13T08:40:52Z",
+ "lastRunUtc": "2026-12-14T03:49:38Z",
  "ok": true,
  "pagesScanned": 158,
- "pagesLive": 158,
+ "pagesLive": 157,
  "source": "sitemap",
- "changesThisRun": 0,
- "networkErrors": 0,
+ "changesThisRun": 1,
+ "networkErrors": 1,
  "intervalHours": 4,
  "checks": [
   {
@@ -30,7 +30,7 @@
    "id": "yahoo",
    "label": "Old Yahoo email still shown",
    "task": "BS-08",
-   "pages": 158,
+   "pages": 157,
    "examples": [
     "https://bangkoksurrogacy.com/blog/",
     "https://bangkoksurrogacy.com/all-you-need-to-know-about-surrogacy/",
