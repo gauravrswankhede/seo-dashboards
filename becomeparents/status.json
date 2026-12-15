@@ -1,10 +1,10 @@
 {
- "lastRunUtc": "2026-12-14T21:01:33Z",
+ "lastRunUtc": "2026-12-15T19:37:08Z",
  "ok": true,
- "pagesScanned": 349,
- "pagesLive": 348,
+ "pagesScanned": 350,
+ "pagesLive": 349,
  "source": "sitemap",
- "changesThisRun": 0,
+ "changesThisRun": 201,
  "networkErrors": 0,
  "intervalHours": 4,
  "checks": [
@@ -37,26 +37,26 @@
    "id": "argentina",
    "label": "Argentina mentioned as a destination",
    "task": "BP-04",
-   "pages": 200,
+   "pages": 201,
    "examples": [
     "https://becomeparents.com/blog/",
+    "https://becomeparents.com/surrogacy-eligibility-for-oci-cardholders-in-india/",
     "https://becomeparents.com/positive-and-negative-aspects-of-surrogate-parenthood/",
     "https://becomeparents.com/analysis-on-third-party-reproduction/",
-    "https://becomeparents.com/how-to-find-best-asian-egg-donors/",
-    "https://becomeparents.com/common-myths-around-surrogacy/"
+    "https://becomeparents.com/how-to-find-best-asian-egg-donors/"
    ]
   },
   {
    "id": "archive",
    "label": "Links pointing to web.archive.org",
    "task": "BP-05",
-   "pages": 200,
+   "pages": 201,
    "examples": [
     "https://becomeparents.com/blog/",
+    "https://becomeparents.com/surrogacy-eligibility-for-oci-cardholders-in-india/",
     "https://becomeparents.com/positive-and-negative-aspects-of-surrogate-parenthood/",
     "https://becomeparents.com/analysis-on-third-party-reproduction/",
-    "https://becomeparents.com/how-to-find-best-asian-egg-donors/",
-    "https://becomeparents.com/common-myths-around-surrogacy/"
+    "https://becomeparents.com/how-to-find-best-asian-egg-donors/"
    ]
   },
   {
@@ -72,13 +72,13 @@
    "id": "pageid",
    "label": "Links to ?page_id= URLs",
    "task": "BP-11",
-   "pages": 200,
+   "pages": 201,
    "examples": [
     "https://becomeparents.com/blog/",
+    "https://becomeparents.com/surrogacy-eligibility-for-oci-cardholders-in-india/",
     "https://becomeparents.com/positive-and-negative-aspects-of-surrogate-parenthood/",
     "https://becomeparents.com/analysis-on-third-party-reproduction/",
-    "https://becomeparents.com/how-to-find-best-asian-egg-donors/",
-    "https://becomeparents.com/common-myths-around-surrogacy/"
+    "https://becomeparents.com/how-to-find-best-asian-egg-donors/"
    ]
   },
   {
