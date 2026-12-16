@@ -1,10 +1,10 @@
 {
- "lastRunUtc": "2026-12-16T09:13:06Z",
+ "lastRunUtc": "2026-12-16T21:10:27Z",
  "ok": true,
- "pagesScanned": 350,
- "pagesLive": 349,
+ "pagesScanned": 351,
+ "pagesLive": 350,
  "source": "sitemap",
- "changesThisRun": 0,
+ "changesThisRun": 43,
  "networkErrors": 0,
  "intervalHours": 4,
  "checks": [
@@ -37,7 +37,7 @@
    "id": "argentina",
    "label": "Argentina mentioned as a destination",
    "task": "BP-04",
-   "pages": 201,
+   "pages": 202,
    "examples": [
     "https://becomeparents.com/blog/",
     "https://becomeparents.com/surrogacy-eligibility-for-oci-cardholders-in-india/",
@@ -50,7 +50,7 @@
    "id": "archive",
    "label": "Links pointing to web.archive.org",
    "task": "BP-05",
-   "pages": 201,
+   "pages": 202,
    "examples": [
     "https://becomeparents.com/blog/",
     "https://becomeparents.com/surrogacy-eligibility-for-oci-cardholders-in-india/",
@@ -72,7 +72,7 @@
    "id": "pageid",
    "label": "Links to ?page_id= URLs",
    "task": "BP-11",
-   "pages": 201,
+   "pages": 202,
    "examples": [
     "https://becomeparents.com/blog/",
     "https://becomeparents.com/surrogacy-eligibility-for-oci-cardholders-in-india/",
