@@ -1,10 +1,10 @@
 {
- "lastRunUtc": "2026-12-18T15:04:23Z",
+ "lastRunUtc": "2026-12-18T20:35:03Z",
  "ok": true,
- "pagesScanned": 352,
- "pagesLive": 351,
+ "pagesScanned": 349,
+ "pagesLive": 348,
  "source": "sitemap",
- "changesThisRun": 1,
+ "changesThisRun": 3,
  "networkErrors": 0,
  "intervalHours": 4,
  "checks": [
@@ -91,13 +91,13 @@
   {
    "id": "no_meta",
    "label": "Pages missing a meta description",
-   "pages": 133,
+   "pages": 130,
    "examples": [
     "https://becomeparents.com/author/admin/",
-    "https://becomeparents.com/author/admin/page/1/",
-    "https://becomeparents.com/author/admin/page/3/",
-    "https://becomeparents.com/author/admin/page/4/",
-    "https://becomeparents.com/author/admin/page/5/"
+    "https://becomeparents.com/author/admin/page/5/",
+    "https://becomeparents.com/author/admin/page/6/",
+    "https://becomeparents.com/author/drsreelatha/",
+    "https://becomeparents.com/author/gaurav-wankhede/"
    ],
    "generic": true
   },
@@ -126,13 +126,13 @@
   {
    "id": "noindex",
    "label": "Pages set to noindex",
-   "pages": 110,
+   "pages": 107,
    "examples": [
     "https://becomeparents.com/author/admin/",
-    "https://becomeparents.com/author/admin/page/1/",
-    "https://becomeparents.com/author/admin/page/3/",
-    "https://becomeparents.com/author/admin/page/4/",
-    "https://becomeparents.com/author/admin/page/5/"
+    "https://becomeparents.com/author/admin/page/5/",
+    "https://becomeparents.com/author/admin/page/6/",
+    "https://becomeparents.com/author/drsreelatha/",
+    "https://becomeparents.com/author/gaurav-wankhede/"
    ],
    "generic": true
   },
@@ -146,7 +146,7 @@
   {
    "id": "alt",
    "label": "Pages with images missing alt text",
-   "pages": 187,
+   "pages": 184,
    "examples": [
     "https://becomeparents.com/blog/",
     "https://becomeparents.com/vital-role-of-pregnancy-nutrition/",
