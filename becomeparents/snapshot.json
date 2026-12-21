@@ -1,33 +1,18 @@
 {
 "https://becomeparents.com/": {
-"canonical": "https://becomeparents.com/",
-"fingerprint": "6157ad6f1b7c6459",
-"h1": [
-"IVF, Egg Donations, and Surrogacy Services worldwide"
-],
-"h2": [
-"",
-"Surrogacy agency in Kenya, Argentina, Thailand, India and georgia",
-"Here at Become parents, we live by our motive of providing:",
-"WHAT OUR PATIENTS ARE SAYING"
-],
-"img_missing_alt": 2,
-"lastmod": "2026-12-12T06:58:48+00:00",
-"meta_description": "International Surrogacy Agency for single parents, same-sex and married couples. Become Parents guided personally since 2007.",
-"og_image": true,
-"robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
-"schema": [
-"Article",
-"ImageObject",
-"Organization",
-"Person",
-"SearchAction",
-"WebPage",
-"WebSite"
-],
+"canonical": "",
+"fingerprint": "0564428ddbdf2edf",
+"h1": [],
+"h2": [],
+"img_missing_alt": 0,
+"lastmod": "",
+"meta_description": "",
+"og_image": false,
+"robots": "",
+"schema": [],
 "status": 200,
-"title": "International Surrogacy Agency for Singles & Couples | Become Parents",
-"words": 2235
+"title": "One moment, please...Loader",
+"words": 11
 },
 "https://becomeparents.com/about-our-surrogate-mother/": {
 "canonical": "https://becomeparents.com/about-our-surrogate-mother/",
@@ -3478,10 +3463,6 @@
 "status": 200,
 "title": "IVF in Georgia: Clinics, Costs & Treatment Options",
 "words": 1349
-},
-"https://becomeparents.com/ivf-in-kenya/": {
-"lastmod": "2026-11-10T08:52:20+00:00",
-"status": 500
 },
 "https://becomeparents.com/ivf-in-russia/": {
 "canonical": "https://becomeparents.com/ivf-and-fertility-solutions/",

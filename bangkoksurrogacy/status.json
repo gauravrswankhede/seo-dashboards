@@ -1,10 +1,10 @@
 {
- "lastRunUtc": "2026-12-21T05:49:46Z",
+ "lastRunUtc": "2026-12-21T17:57:37Z",
  "ok": true,
  "pagesScanned": 159,
  "pagesLive": 159,
- "source": "sitemap",
- "changesThisRun": 0,
+ "source": "links",
+ "changesThisRun": 9,
  "networkErrors": 0,
  "intervalHours": 4,
  "checks": [
@@ -19,36 +19,22 @@
    "id": "legal_claim",
    "label": "Says surrogacy in Thailand is legal for foreigners",
    "task": "BS-01",
-   "pages": 1,
-   "examples": [
-    "https://bangkoksurrogacy.com/"
-   ]
+   "pages": 0,
+   "examples": []
   },
   {
    "id": "yahoo",
    "label": "Old Yahoo email still shown",
    "task": "BS-08",
-   "pages": 159,
-   "examples": [
-    "https://bangkoksurrogacy.com/blog/",
-    "https://bangkoksurrogacy.com/all-you-need-to-know-about-surrogacy/",
-    "https://bangkoksurrogacy.com/what-help-can-a-surrogacy-agency-offer-post-delivery-for-my-baby/",
-    "https://bangkoksurrogacy.com/what-to-do-after-the-embryo-transfer/",
-    "https://bangkoksurrogacy.com/7-reasons-why-you-should-hire-an-attorney-for-your-surrogacy-journey/"
-   ]
+   "pages": 0,
+   "examples": []
   },
   {
    "id": "admin",
    "label": "Author shown as 'admin'",
    "task": "BS-09",
-   "pages": 79,
-   "examples": [
-    "https://bangkoksurrogacy.com/all-you-need-to-know-about-surrogacy/",
-    "https://bangkoksurrogacy.com/what-help-can-a-surrogacy-agency-offer-post-delivery-for-my-baby/",
-    "https://bangkoksurrogacy.com/what-to-do-after-the-embryo-transfer/",
-    "https://bangkoksurrogacy.com/7-reasons-why-you-should-hire-an-attorney-for-your-surrogacy-journey/",
-    "https://bangkoksurrogacy.com/need-to-know-facts-for-an-egg-donor/"
-   ]
+   "pages": 0,
+   "examples": []
   },
   {
    "id": "no_title",
@@ -60,13 +46,13 @@
   {
    "id": "no_meta",
    "label": "Pages missing a meta description",
-   "pages": 44,
+   "pages": 45,
    "examples": [
-    "https://bangkoksurrogacy.com/all-you-need-to-know-about-surrogacy/",
-    "https://bangkoksurrogacy.com/what-to-do-after-the-embryo-transfer/",
+    "https://bangkoksurrogacy.com/",
+    "https://bangkoksurrogacy.com/4-key-factors-to-be-aware-of-while-bringing-an-egg-donor-into-your-ivf-journey/",
+    "https://bangkoksurrogacy.com/4-reasons-why-a-legal-attorney-is-a-pre-requisite-for-your-surrogacy-arrangement/",
     "https://bangkoksurrogacy.com/7-reasons-why-you-should-hire-an-attorney-for-your-surrogacy-journey/",
-    "https://bangkoksurrogacy.com/need-to-know-facts-for-an-egg-donor/",
-    "https://bangkoksurrogacy.com/know-the-amazing-benefits-of-surrogacy-in-georgia/"
+    "https://bangkoksurrogacy.com/affordable-gay-friendly-surrogacy-destinations/"
    ],
    "generic": true
   },
@@ -75,19 +61,20 @@
    "label": "Pages without exactly one H1",
    "pages": 35,
    "examples": [
-    "https://bangkoksurrogacy.com/know-the-process-of-surrogacy-in-ukraine-what-are-the-available-packages/",
-    "https://bangkoksurrogacy.com/surrogacy-in-uk-major-elements-costs-and-related-aspects/",
-    "https://bangkoksurrogacy.com/method-of-surrogacy-in-ireland/",
-    "https://bangkoksurrogacy.com/procedure-of-surrogacy-service-in-the-u-s-a/",
-    "https://bangkoksurrogacy.com/surrogacy-in-uk-all-you-need-to-know-about-it/"
+    "https://bangkoksurrogacy.com/",
+    "https://bangkoksurrogacy.com/affordable-cost-of-surrogacy-in-ukraine-makes-it-an-ideal-destination-for-childless-couples/",
+    "https://bangkoksurrogacy.com/does-canada-allow-surrogacy-what-is-the-complete-procedure/",
+    "https://bangkoksurrogacy.com/is-same-sex-surrogacy-allowed-in-cambodia/",
+    "https://bangkoksurrogacy.com/iui/"
    ],
    "generic": true
   },
   {
    "id": "no_schema",
    "label": "Pages without schema (JSON-LD)",
-   "pages": 2,
+   "pages": 3,
    "examples": [
+    "https://bangkoksurrogacy.com/",
     "https://bangkoksurrogacy.com/ourteam/dr-khandwala/",
     "https://bangkoksurrogacy.com/ourteam/gaurav-wankhede/"
    ],
@@ -103,12 +90,12 @@
   {
    "id": "thin",
    "label": "Thin pages (under 300 words)",
-   "pages": 7,
+   "pages": 8,
    "examples": [
-    "https://bangkoksurrogacy.com/test-post/",
+    "https://bangkoksurrogacy.com/",
+    "https://bangkoksurrogacy.com/contact-us/",
     "https://bangkoksurrogacy.com/gallery/",
     "https://bangkoksurrogacy.com/our-team/",
-    "https://bangkoksurrogacy.com/contact-us/",
     "https://bangkoksurrogacy.com/ourteam/"
    ],
    "generic": true
@@ -116,13 +103,13 @@
   {
    "id": "alt",
    "label": "Pages with images missing alt text",
-   "pages": 18,
+   "pages": 17,
    "examples": [
-    "https://bangkoksurrogacy.com/what-help-can-a-surrogacy-agency-offer-post-delivery-for-my-baby/",
-    "https://bangkoksurrogacy.com/surrogacy-pros-and-cons-for-intended-parents/",
-    "https://bangkoksurrogacy.com/know-all-the-benefits-of-surrogacy-for-everybody-involved/",
     "https://bangkoksurrogacy.com/4-key-factors-to-be-aware-of-while-bringing-an-egg-donor-into-your-ivf-journey/",
-    "https://bangkoksurrogacy.com/4-reasons-why-a-legal-attorney-is-a-pre-requisite-for-your-surrogacy-arrangement/"
+    "https://bangkoksurrogacy.com/4-reasons-why-a-legal-attorney-is-a-pre-requisite-for-your-surrogacy-arrangement/",
+    "https://bangkoksurrogacy.com/easy-tips-for-successful-surrogacy-pregnancy/",
+    "https://bangkoksurrogacy.com/everything-you-need-to-know-about-the-surrogacy-process/",
+    "https://bangkoksurrogacy.com/gestational-surrogacy/"
    ],
    "generic": true
   },

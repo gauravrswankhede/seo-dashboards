@@ -1,10 +1,10 @@
 {
- "lastRunUtc": "2026-12-21T05:49:46Z",
+ "lastRunUtc": "2026-12-21T17:57:37Z",
  "ok": true,
- "pagesScanned": 349,
+ "pagesScanned": 348,
  "pagesLive": 348,
- "source": "sitemap",
- "changesThisRun": 0,
+ "source": "links",
+ "changesThisRun": 10,
  "networkErrors": 0,
  "intervalHours": 4,
  "checks": [
@@ -12,19 +12,15 @@
    "id": "yahoo",
    "label": "Old Yahoo email still shown",
    "task": "BP-02",
-   "pages": 1,
-   "examples": [
-    "https://becomeparents.com/faq/"
-   ]
+   "pages": 0,
+   "examples": []
   },
   {
    "id": "success",
    "label": "Unsourced success-rate claim (85\u201390% / highest success rate)",
    "task": "BP-03",
-   "pages": 1,
-   "examples": [
-    "https://becomeparents.com/"
-   ]
+   "pages": 0,
+   "examples": []
   },
   {
    "id": "years",
@@ -37,49 +33,29 @@
    "id": "argentina",
    "label": "Argentina mentioned as a destination",
    "task": "BP-04",
-   "pages": 203,
-   "examples": [
-    "https://becomeparents.com/blog/",
-    "https://becomeparents.com/surrogacy-eligibility-for-oci-cardholders-in-india/",
-    "https://becomeparents.com/positive-and-negative-aspects-of-surrogate-parenthood/",
-    "https://becomeparents.com/analysis-on-third-party-reproduction/",
-    "https://becomeparents.com/how-to-find-best-asian-egg-donors/"
-   ]
+   "pages": 0,
+   "examples": []
   },
   {
    "id": "archive",
    "label": "Links pointing to web.archive.org",
    "task": "BP-05",
-   "pages": 203,
-   "examples": [
-    "https://becomeparents.com/blog/",
-    "https://becomeparents.com/surrogacy-eligibility-for-oci-cardholders-in-india/",
-    "https://becomeparents.com/positive-and-negative-aspects-of-surrogate-parenthood/",
-    "https://becomeparents.com/analysis-on-third-party-reproduction/",
-    "https://becomeparents.com/how-to-find-best-asian-egg-donors/"
-   ]
+   "pages": 0,
+   "examples": []
   },
   {
    "id": "dummy",
    "label": "Placeholder images (dummy.png)",
    "task": "BP-08",
-   "pages": 1,
-   "examples": [
-    "https://becomeparents.com/"
-   ]
+   "pages": 0,
+   "examples": []
   },
   {
    "id": "pageid",
    "label": "Links to ?page_id= URLs",
    "task": "BP-11",
-   "pages": 203,
-   "examples": [
-    "https://becomeparents.com/blog/",
-    "https://becomeparents.com/surrogacy-eligibility-for-oci-cardholders-in-india/",
-    "https://becomeparents.com/positive-and-negative-aspects-of-surrogate-parenthood/",
-    "https://becomeparents.com/analysis-on-third-party-reproduction/",
-    "https://becomeparents.com/how-to-find-best-asian-egg-donors/"
-   ]
+   "pages": 0,
+   "examples": []
   },
   {
    "id": "no_title",
@@ -91,35 +67,37 @@
   {
    "id": "no_meta",
    "label": "Pages missing a meta description",
-   "pages": 130,
+   "pages": 131,
    "examples": [
+    "https://becomeparents.com/",
     "https://becomeparents.com/author/admin/",
     "https://becomeparents.com/author/admin/page/5/",
     "https://becomeparents.com/author/admin/page/6/",
-    "https://becomeparents.com/author/drsreelatha/",
-    "https://becomeparents.com/author/gaurav-wankhede/"
+    "https://becomeparents.com/author/drsreelatha/"
    ],
    "generic": true
   },
   {
    "id": "h1_count",
    "label": "Pages without exactly one H1",
-   "pages": 3,
+   "pages": 4,
    "examples": [
-    "https://becomeparents.com/hope-in-georgia-through-surrogacy/",
+    "https://becomeparents.com/",
+    "https://becomeparents.com/about-our-surrogate-mother/",
     "https://becomeparents.com/blastocyst/",
-    "https://becomeparents.com/about-our-surrogate-mother/"
+    "https://becomeparents.com/hope-in-georgia-through-surrogacy/"
    ],
    "generic": true
   },
   {
    "id": "no_schema",
    "label": "Pages without schema (JSON-LD)",
-   "pages": 3,
+   "pages": 4,
    "examples": [
-    "https://becomeparents.com/testimonial/robin-yesudas-2011/",
+    "https://becomeparents.com/",
+    "https://becomeparents.com/testimonial/allan-mark-2007/",
     "https://becomeparents.com/testimonial/jim-allie-2008/",
-    "https://becomeparents.com/testimonial/allan-mark-2007/"
+    "https://becomeparents.com/testimonial/robin-yesudas-2011/"
    ],
    "generic": true
   },
@@ -139,30 +117,30 @@
   {
    "id": "thin",
    "label": "Thin pages (under 300 words)",
-   "pages": 0,
-   "examples": [],
+   "pages": 1,
+   "examples": [
+    "https://becomeparents.com/"
+   ],
    "generic": true
   },
   {
    "id": "alt",
    "label": "Pages with images missing alt text",
-   "pages": 184,
+   "pages": 183,
    "examples": [
-    "https://becomeparents.com/blog/",
-    "https://becomeparents.com/vital-role-of-pregnancy-nutrition/",
-    "https://becomeparents.com/pre-birth-orders-and-post-birth-orders/",
-    "https://becomeparents.com/role-of-a-legal-counselor/",
-    "https://becomeparents.com/surrogates-medical-autonomy/"
+    "https://becomeparents.com/about-us/",
+    "https://becomeparents.com/accommodation-and-logistics/",
+    "https://becomeparents.com/author/admin/",
+    "https://becomeparents.com/author/admin/page/5/",
+    "https://becomeparents.com/author/admin/page/6/"
    ],
    "generic": true
   },
   {
    "id": "broken",
    "label": "Pages returning errors (4xx/5xx)",
-   "pages": 1,
-   "examples": [
-    "https://becomeparents.com/ivf-in-kenya/"
-   ],
+   "pages": 0,
+   "examples": [],
    "generic": true
   }
  ]
