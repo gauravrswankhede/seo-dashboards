@@ -1,10 +1,10 @@
 {
- "lastRunUtc": "2026-12-23T11:34:31Z",
+ "lastRunUtc": "2026-12-23T19:04:29Z",
  "ok": true,
  "pagesScanned": 349,
  "pagesLive": 348,
  "source": "sitemap",
- "changesThisRun": 0,
+ "changesThisRun": 407,
  "networkErrors": 0,
  "intervalHours": 4,
  "checks": [
@@ -37,13 +37,13 @@
    "id": "argentina",
    "label": "Argentina mentioned as a destination",
    "task": "BP-04",
-   "pages": 203,
+   "pages": 50,
    "examples": [
     "https://becomeparents.com/blog/",
-    "https://becomeparents.com/surrogacy-eligibility-for-oci-cardholders-in-india/",
-    "https://becomeparents.com/positive-and-negative-aspects-of-surrogate-parenthood/",
-    "https://becomeparents.com/analysis-on-third-party-reproduction/",
-    "https://becomeparents.com/how-to-find-best-asian-egg-donors/"
+    "https://becomeparents.com/surrogacy-for-gay-couples-your-complete-guide-to-building-a-family-through-surrogacy/",
+    "https://becomeparents.com/countries-where-surrogacy-is-allowed-around-the-world-a-clear-friendly-guide-for-intended-parents/",
+    "https://becomeparents.com/start-surrogacy-being-a-single-mother-at-40/",
+    "https://becomeparents.com/navigating-global-surrogacy-laws-in-2025/"
    ]
   },
   {
