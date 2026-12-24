@@ -1,11 +1,11 @@
 {
- "lastRunUtc": "2026-12-24T00:27:48Z",
+ "lastRunUtc": "2026-12-24T11:37:31Z",
  "ok": true,
  "pagesScanned": 349,
- "pagesLive": 348,
+ "pagesLive": 347,
  "source": "sitemap",
- "changesThisRun": 0,
- "networkErrors": 0,
+ "changesThisRun": 205,
+ "networkErrors": 1,
  "intervalHours": 4,
  "checks": [
   {
@@ -30,8 +30,10 @@
    "id": "years",
    "label": "'20+ years of experience' claim",
    "task": "BP-03",
-   "pages": 0,
-   "examples": []
+   "pages": 1,
+   "examples": [
+    "https://becomeparents.com/"
+   ]
   },
   {
    "id": "argentina",
@@ -50,7 +52,7 @@
    "id": "archive",
    "label": "Links pointing to web.archive.org",
    "task": "BP-05",
-   "pages": 203,
+   "pages": 202,
    "examples": [
     "https://becomeparents.com/blog/",
     "https://becomeparents.com/surrogacy-eligibility-for-oci-cardholders-in-india/",
@@ -72,7 +74,7 @@
    "id": "pageid",
    "label": "Links to ?page_id= URLs",
    "task": "BP-11",
-   "pages": 203,
+   "pages": 202,
    "examples": [
     "https://becomeparents.com/blog/",
     "https://becomeparents.com/surrogacy-eligibility-for-oci-cardholders-in-india/",
@@ -146,7 +148,7 @@
   {
    "id": "alt",
    "label": "Pages with images missing alt text",
-   "pages": 184,
+   "pages": 183,
    "examples": [
     "https://becomeparents.com/blog/",
     "https://becomeparents.com/vital-role-of-pregnancy-nutrition/",
