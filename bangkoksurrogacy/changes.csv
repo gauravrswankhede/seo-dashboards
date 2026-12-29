@@ -1796,3 +1796,8 @@ timestamp_utc,url,change,field,before,after,lastmod
 2026-12-22T02:11:29Z,https://bangkoksurrogacy.com/,Schema changed,schema,none,Article | ImageObject | Organization | Person | SearchAction | WebPage | WebSite,2025-03-12T07:39:39+00:00
 2026-12-22T02:11:29Z,https://bangkoksurrogacy.com/,Image alt text changed,img_missing_alt,0 missing,3 missing,2025-03-12T07:39:39+00:00
 2026-12-22T02:11:29Z,https://bangkoksurrogacy.com/,Content edited,words,11,1918 (+1907 words),2025-03-12T07:39:39+00:00
+2026-12-29T22:15:05Z,https://bangkoksurrogacy.com/blog/,Content edited,words,890,954 (+64 words),2022-11-14T06:42:26+00:00
+2026-12-29T22:15:05Z,https://bangkoksurrogacy.com/surrogacy-in-georgia-facts/,Content edited,words,1181,1179 (-2 words),2026-12-09T10:51:03+00:00
+2026-12-29T22:15:05Z,https://bangkoksurrogacy.com/,Image alt text changed,img_missing_alt,3 missing,5 missing,2025-03-12T07:39:39+00:00
+2026-12-29T22:15:05Z,https://bangkoksurrogacy.com/,Content edited,words,1918,1972 (+54 words),2025-03-12T07:39:39+00:00
+2026-12-29T22:15:05Z,https://bangkoksurrogacy.com/test-post/,Page removed,status,200,404,
